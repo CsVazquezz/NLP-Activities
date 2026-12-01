@@ -1,0 +1,18 @@
+# Datos y modelos (se descargan o se generan al correr los notebooks)
+*.pkl
+*.pickle
+glove*.txt
+pg2000.txt
+*.pt
+*.pth
+
+# Entornos y temporales
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Credenciales
+.env
+*.key
